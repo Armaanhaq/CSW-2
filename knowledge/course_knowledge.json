@@ -1,0 +1,196 @@
+[
+  {
+    "title": "Python basics: values, types, input and output",
+    "source": "Week 1 walkthroughs and DEMO/record_check.py",
+    "keywords": [
+      "python",
+      "print",
+      "input",
+      "variable",
+      "type",
+      "string",
+      "integer",
+      "float",
+      "casting",
+      "f-string",
+      "format",
+      "arithmetic",
+      "output",
+      "value"
+    ],
+    "content": "Python statements run from top to bottom. print() displays information. Variables give names to values. Common types include str for text, int for whole numbers, float for decimal numbers and bool for True/False. input() reads text from the user; convert numeric input with int() or float() before arithmetic. f-strings insert values into readable output, for example f'Magnitude: {mag:.1f}'. The record_check demo asks for an ID, value and limit, calculates a difference and percentage, then prints a formatted report."
+  },
+  {
+    "title": "Decisions, loops and control flow",
+    "source": "Week 2 walkthroughs and record_check progression",
+    "keywords": [
+      "if",
+      "elif",
+      "else",
+      "for",
+      "while",
+      "loop",
+      "condition",
+      "decision",
+      "control flow",
+      "comparison",
+      "break",
+      "continue"
+    ],
+    "content": "Conditional statements choose which code runs. if checks a condition, elif checks another condition and else handles the remaining case. Comparison operators include ==, !=, >, <, >= and <=. A for loop processes each item in a sequence. A while loop repeats while a condition remains true. Use loops to process many records rather than writing the same code repeatedly. The record-check example uses a conditional expression to label a record as OVER LIMIT or OK."
+  },
+  {
+    "title": "Functions, parameters, return values and modules",
+    "source": "Week 3 walkthroughs and DEMO/record_check.py",
+    "keywords": [
+      "function",
+      "def",
+      "parameter",
+      "argument",
+      "return",
+      "scope",
+      "module",
+      "import",
+      "main",
+      "docstring"
+    ],
+    "content": "A function is a named reusable block created with def. Parameters are the names in the function definition; arguments are the values passed when calling it. return sends a result back to the caller. Variables created inside a function are local to that function unless returned or otherwise shared. A module is a Python file that can be imported. if __name__ == '__main__' makes code run only when the file is executed directly. Functions help split a program into smaller jobs."
+  },
+  {
+    "title": "Lists, dictionaries, tuples, sets and files",
+    "source": "Week 4 README, walkthroughs and LAB/W04_Lab.ipynb",
+    "keywords": [
+      "list",
+      "dictionary",
+      "dict",
+      "tuple",
+      "set",
+      "file",
+      "csv",
+      "read",
+      "write",
+      "with",
+      "try",
+      "except",
+      "exception",
+      "records",
+      "comprehension",
+      "zip"
+    ],
+    "content": "A list stores an ordered collection and can be changed. A tuple is ordered but cannot be changed after creation. A dictionary stores key-value pairs and is useful for representing one record. A set stores unique values and supports fast membership checks. A list of dictionaries is a useful way to represent many records. Use with open(...) to read or write files safely. try/except handles expected errors such as FileNotFoundError, KeyError, IndexError and ValueError. A list comprehension creates a new list from an iterable."
+  },
+  {
+    "title": "Classes, objects, attributes and methods",
+    "source": "Week 5 README, walkthroughs and DEMO/record_check.py",
+    "keywords": [
+      "class",
+      "object",
+      "self",
+      "init",
+      "attribute",
+      "method",
+      "oop",
+      "instance",
+      "component"
+    ],
+    "content": "A class defines the structure and behaviour of objects. __init__ runs when an object is created and sets up its attributes. self refers to the current object and is the first parameter of an instance method. Attributes store an object's data; methods are functions attached to the class. A list of objects can represent many records. The Week 5 record_check demo bundles related record data and behaviour into one reusable component."
+  },
+  {
+    "title": "Git, GitHub and keeping a portfolio",
+    "source": "Week 6 portfolio checklist and weekly lab wrap-up instructions",
+    "keywords": [
+      "git",
+      "github",
+      "commit",
+      "push",
+      "repository",
+      "version control",
+      "portfolio",
+      "gitignore",
+      "stage"
+    ],
+    "content": "Git is a version-control tool that records changes in a project over time. A repository is the project tracked by Git. git add stages selected changes, git commit saves a named snapshot locally, and git push sends commits to a remote repository such as GitHub. A .gitignore file lists generated or private files that should not be tracked, such as virtual environments, Python cache folders, local databases and secrets. requirements.txt records the Python packages needed to recreate the environment; the .venv folder itself should not be uploaded."
+  },
+  {
+    "title": "Pandas and data analysis",
+    "source": "Pandas walkthroughs and data-analysis lab materials",
+    "keywords": [
+      "pandas",
+      "dataframe",
+      "series",
+      "read_csv",
+      "loc",
+      "iloc",
+      "filter",
+      "groupby",
+      "sort_values",
+      "mean",
+      "sum",
+      "aggregate",
+      "visualization",
+      "chart"
+    ],
+    "content": "Pandas is used to work with tabular data. A Series is one labelled column; a DataFrame is a table with rows and columns. pd.read_csv() loads a CSV file. Use loc for label-based selection and iloc for position-based selection. Boolean conditions filter rows. groupby() groups rows by category so you can calculate summaries such as count, mean or sum. sort_values() orders rows. Charts help communicate patterns in the data."
+  },
+  {
+    "title": "Strings and text manipulation",
+    "source": "Week 8 - Strings and Text Manipulation README and walkthroughs W07T01–W07T04",
+    "keywords": [
+      "string",
+      "text",
+      "lower",
+      "upper",
+      "title",
+      "strip",
+      "split",
+      "join",
+      "replace",
+      "find",
+      "regex",
+      "regular expression",
+      "parse",
+      "clean",
+      "whitespace"
+    ],
+    "content": "String methods help clean and search text. lower(), upper() and title() change letter case in a returned string. strip(), lstrip() and rstrip() remove whitespace. Use in or find() to search text; find() returns -1 when the text is not found. replace() changes matching text. split() breaks a string into a list; join() combines strings from a list. Parsing messy text often follows the steps strip, split, clean, convert and store. Regular expressions can search for patterns in text."
+  },
+  {
+    "title": "Getting real data from APIs and web files",
+    "source": "Week 9 - Pulling Real Data README, walkthroughs and DEMO/project/fetch_data.py",
+    "keywords": [
+      "api",
+      "requests",
+      "http",
+      "json",
+      "csv",
+      "web",
+      "download",
+      "timeout",
+      "raise_for_status",
+      "json_normalize",
+      "regex",
+      "class",
+      "external data"
+    ],
+    "content": "The requests library can call a web API. requests.get(url, params=params, timeout=15) sends a request. response.raise_for_status() raises an error for unsuccessful HTTP responses. response.json() reads JSON data. pandas.json_normalize() flattens nested JSON into columns. A cleaning function can rename columns, keep needed fields, convert timestamps, remove incomplete rows and save a CSV. Network requests should use a timeout and handle RequestException so the program can recover when the service is unavailable."
+  },
+  {
+    "title": "This project: Earthquake Intelligence Explorer",
+    "source": "This repository README and app_model modules",
+    "keywords": [
+      "project",
+      "earthquake",
+      "dashboard",
+      "chatbot",
+      "dataset",
+      "region",
+      "magnitude",
+      "depth",
+      "tsunami",
+      "streamlit",
+      "cache",
+      "gitignore"
+    ],
+    "content": "The application explores earthquake event records from the supplied USGS dataset. earthquakes_raw.csv preserves the original seven fields: time, place, mag, mag_type, depth_km, significance and tsunami. earthquakes_enriched.csv adds event_date, event_month, day_of_week, region, magnitude_band and depth_band. regional_profiles.csv is an aggregated summary derived from the enriched records; it is not an independent external source. The chatbot searches this local course knowledge file and only answers when it finds relevant repository content. Streamlit caching avoids rereading and reprocessing the same CSV on every rerun. The .gitignore file prevents local/generated files such as .venv, __pycache__, local database files and secrets from being committed. A virtual environment isolates this project's packages. Streamlit st.cache_data stores a function result temporarily so CSV data does not need to be reloaded on every rerun; the CSV files remain the source of truth."
+  }
+]

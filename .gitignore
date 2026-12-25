@@ -1,0 +1,19 @@
+# Python virtual environment and interpreter cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local database and user-uploaded data
+DATA/app.db
+DATA/uploads/
+
+# Streamlit secrets and local settings
+.streamlit/secrets.toml
+
+# Notebook/editor/OS cache files
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.log
